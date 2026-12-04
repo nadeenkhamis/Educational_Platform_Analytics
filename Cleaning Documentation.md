@@ -1,26 +1,6 @@
-# Educational Platform – Project Documentation
+# Project Documentation
 
 This project focuses on preparing and cleaning the data for the **Educational Platform** analysis.
-
----
-
-## Dashboard Preview
-
-### 1. Learning & Enrollment Overview
-
-![Learning and Enrollment Overview](images/01_learning_enrollment_overview.jpg)
-
-### 2. Instructor & Reviews Analysis
-
-![Instructor and Reviews Analysis](images/02_instructor_reviews_analysis.jpg)
-
-### 3. Revenue Analysis
-
-![Revenue Analysis](images/03_revenue_analysis.jpg)
-
-### 4. Student Acquisition & Growth
-
-![Student Acquisition and Growth](images/04_student_acquisition_growth.jpg)
 
 ---
 
@@ -55,6 +35,12 @@ The project contains the following tables:
 - **Age Group Column:** Empty (null) rows were removed.
 - **City Column:** Different forms of data (e.g., Cairo, CAIRO) were edited using Trim and Capitalize Each Word.
 - **Country Column:** Different forms of data (e.g., UAE, United Arab Emirates) were edited using Replace Values.
+
+| Column | Before | After |
+|---|---:|---:|
+| Gender | F, M, FEMAILE | Female, Male |
+| City | cairo, CAIRO | Cairo |
+|  Country | UAE | United Arab Emirates |
 
 ### 2. Courses Table
 
@@ -119,5 +105,22 @@ The project contains the following tables:
 - **Rating Column:** Different forms of data (e.g., `stars` added to numbers) were edited by extracting values before the space delimiter.
 
 ---
+## Dashboard Preview
+
+### 1. Learning & Enrollment Overview
+
+![Learning and Enrollment Overview](images/01_learning_enrollment_overview.jpg)
+
+### 2. Instructor & Reviews Analysis
+
+![Instructor and Reviews Analysis](images/02_instructor_reviews_analysis.jpg)
+
+### 3. Revenue Analysis
+
+![Revenue Analysis](images/03_revenue_analysis.jpg)
+
+### 4. Student Acquisition & Growth
+
+![Student Acquisition and Growth](images/04_student_acquisition_growth.jpg)
 
 *Thank you for visiting this project!*
