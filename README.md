@@ -3,7 +3,16 @@
 This project focuses on preparing and analyzing data for the **Educational Platform**.
 
 ---
+## Project Overview
+Every day, an educational platform produces a lot of data, but the true difficulty lies in transforming that data into insightful information that aids in decision-making for the company.
 
+In order to learn how the company is doing in a variety of categories, such as student growth, course popularity, learning engagement, teacher performance, student satisfaction, and income, I investigated educational platform data for this project.
+
+I cleaned, processed, and analyzed the available data in Power BI and Power Query to create an interactive dashboard that unifies these business viewpoints.
+
+Beyond visualizing figures, the primary objective was to understand the underlying processes, pinpoint problem areas, and offer practical suggestions to improve the platform's functionality.
+
+---
 ## Dashboard Preview
 
 ### 1. Learning & Enrollment Overview
@@ -94,9 +103,10 @@ The project contains the following tables:
 
 ## About Me
 
-I'm a **Junior Data Analyst** developing my skills in data cleaning, data analysis, and data visualization. I enjoy working with data and turning it into clear, useful insights.
+I'm Nadeen Ahmed, a **Junior Data Analyst** developing my skills in data cleaning, data analysis, and data visualization. I enjoy working with data and turning it into clear, useful insights.
 
-**Tools and skills:** Power BI, Power Query, DAX, Excel, data cleaning, and data visualization.
+LinkedIn link:https://www.linkedin.com/in/nadeen-khamis-04b349265
+Gmail: nadeenkhamis1992@gmail.com
 
 ---
 
