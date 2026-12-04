@@ -133,17 +133,14 @@ The detailed table-by-table transformations are described in
 
 The project workbook proposes a six-page Power BI management dashboard:
 
-1.  **Overview** --- headline student, enrollment, completion,
-    satisfaction, and revenue KPIs.
-2.  **Students & Enrollment** --- student growth, geographic
+1.  **Students & Enrollment** --- student growth, geographic
     distribution, and acquisition channels.
-3.  **Courses & Learning** --- course popularity, enrollment status,
-    completion, and final scores.
-4.  **Attendance & Engagement** --- active learners, learning sessions,
+2.  **Courses & Learning** --- enrollment status,
+    completion, and final scores, active learners, learning sessions,
     and learning hours.
-5.  **Instructors & Satisfaction** --- instructor performance, course
+3.  **Instructors & Satisfaction** --- instructor performance, course
     ratings, and positive reviews.
-6.  **Revenue** --- gross revenue, refunds, net revenue, revenue trends,
+4.  **Revenue** --- gross revenue, refunds, net revenue, revenue trends,
     and revenue by course/category.
 
 The dashboard plan is designed to support drill-downs and filtering by
@@ -156,20 +153,17 @@ The KPI framework includes:
 
 -   New Students and Total Students
 -   Total Enrollments and Enrollment Growth
--   Completion Rate and Dropout Rate
+-   Completion Rate 
 -   Average Final Score
 -   Active Learners, Learning Sessions, and Learning Hours
 -   Average Rating, Number of Reviews, and Positive Review Percentage
--   Gross Revenue, Refund Amount, Net Revenue, and Revenue Growth
--   Revenue contribution by course and category
+-   Gross Revenue, Refund Amount, Net Revenue.
 
 ### Important calculation rules
 
 -   **Completion Rate** = Completed enrollments / (Completed + Dropped +
     Refunded enrollments). In-progress enrollments are excluded from
     this denominator.
--   **Dropout Rate** = Dropped enrollments / (Completed + Dropped +
-    Refunded enrollments).
 -   **Learning Hours** = Total session duration in minutes / 60.
 -   **Positive Reviews** = Reviews rated 4 or 5 / Total reviews.
 -   **Gross Revenue** includes payment rows that are not marked as
@@ -243,34 +237,6 @@ The supplied executive summary reports the following results for the
     while monitoring both registration growth and the quality of
     acquired students.
 
-## Repository Contents
-
-The project materials supplied for this analysis are:
-
--   `02_Educational_Platform_Analytics_Project.xlsx` --- raw dataset,
-    data dictionary, business questions, KPI definitions, data-model
-    guidance, dashboard plan, and project deliverables.
--   `Educational Platform.docx` --- data-cleaning documentation.
--   `EDUCATIONAL PLATFORM EXECUTIVE SUMMARY.docx` --- executive summary
-    and reported findings.
-
-Add the Power BI report (`.pbix`), exported dashboard images, or any
-supplementary analysis files to the repository when they are ready.
-
-## Notes and Scope
-
--   Nexora Learning and its dataset are **fictional and created for
-    training purposes**.
--   The analysis is limited to the tables and measures available in the
-    supplied workbook.
--   Available cost information includes marketing spend, course
-    production cost, and instructor revenue share. Other operating costs
-    (such as salaries and hosting) are not provided; therefore, a full
-    company profit calculation is outside the available data.
--   Acquisition performance should not be judged by student volume
-    alone; cost and return measures are also relevant.
--   The figures in the Executive Summary are reproduced from the
-    supplied summary document.
 
 ------------------------------------------------------------------------
 
