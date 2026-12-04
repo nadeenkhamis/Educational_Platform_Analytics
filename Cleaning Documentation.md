@@ -120,12 +120,4 @@ The project contains the following tables:
 
 ---
 
-## About Me
-
-I'm a **Junior Data Analyst** developing my skills in data cleaning, data analysis, and data visualization. I enjoy working with data and turning it into clear, useful insights.
-
-**Tools and skills:** Power BI, Power Query, DAX, Excel, data cleaning, and data visualization.
-
----
-
 *Thank you for visiting this project!*
