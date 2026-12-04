@@ -1,64 +1,51 @@
-# Nexora Learning | Educational Platform Analytics
+# Educational Platform – Project Documentation
 
-<p align="center">
-  <strong>End-to-end data cleaning, analysis, and interactive dashboard project</strong><br>
-  <em>Turning educational platform data into actionable insights</em>
-</p>
+This project focuses on preparing and analyzing data for the **Educational Platform**.
 
 ---
-
-## Project Overview
-
-This project analyzes the performance of **Nexora Learning**, an educational platform. It brings together data from students, courses, instructors, enrollments, payments, subscriptions, learning activities, and course reviews to provide a clear view of platform performance.
-
-The Power BI report is organized into four dashboard pages:
-
-1. Learning & Enrollment Overview
-2. Instructor & Reviews Analysis
-3. Revenue Analysis
-4. Student Acquisition & Growth
 
 ## Dashboard Preview
 
 ### 1. Learning & Enrollment Overview
 
-This page provides a high-level view of enrollment, learner activity, course popularity, and completion.
-
-| Dashboard | Key information |
-|---|---|
-| <img src="images/01_learning_enrollment_overview.jpg" alt="Learning and enrollment overview dashboard" width="100%"> | - Total enrollments and active learners<br>- Completion rate and average final score<br>- Top 10 courses by enrollment<br>- Enrollment by category and status<br>- Learning hours by activity type<br>- Active learners by month |
+![Learning and Enrollment Overview](images/01_learning_enrollment_overview.jpg)
 
 ### 2. Instructor & Reviews Analysis
 
-This page focuses on instructor performance and learner feedback.
-
-| Dashboard | Key information |
-|---|---|
-| <img src="images/02_instructor_reviews_analysis.jpg" alt="Instructor and reviews analysis dashboard" width="100%"> | - Total instructors and number of reviews<br>- Average rating and positive reviews<br>- Instructor performance by enrollment, rating, and completion rate<br>- Average rating by course category<br>- Review distribution by rating |
+![Instructor and Reviews Analysis](images/02_instructor_reviews_analysis.jpg)
 
 ### 3. Revenue Analysis
 
-This page summarizes the platform's financial performance and compares revenue across courses and categories.
-
-| Dashboard | Key information |
-|---|---|
-| <img src="images/03_revenue_analysis.jpg" alt="Revenue analysis dashboard" width="100%"> | - Gross revenue, refunds, and net revenue<br>- Revenue growth percentage<br>- Top 10 courses by net revenue<br>- Net revenue by category<br>- Review distribution by rating<br>- Filters by year, category, and course |
+![Revenue Analysis](images/03_revenue_analysis.jpg)
 
 ### 4. Student Acquisition & Growth
 
-This page explores student growth over time and the channels and countries contributing to enrollment.
-
-| Dashboard | Key information |
-|---|---|
-| <img src="images/04_student_acquisition_growth.jpg" alt="Student acquisition and growth dashboard" width="100%"> | - Enrollment growth and revenue growth indicators<br>- Total enrollments and new students<br>- New students and total enrollment by month<br>- Students by country<br>- Students by acquisition channel<br>- Filters by year, acquisition channel, and country |
+![Student Acquisition and Growth](images/04_student_acquisition_growth.jpg)
 
 ---
 
-## Data Sources & Model
+## Business Questions
 
-The project uses eight related tables:
+This project aims to answer the following business questions:
 
-| Table | Original rows | Columns |
+1. How many new students register and how many course enrollments do we get each month? Is the number going up or down?
+2. Which courses and which categories have the most enrollments?
+3. What percentage of enrollments are completed, and which courses have the highest and lowest completion rate?
+4. What is the average final score of students, and which courses have the highest and lowest average score?
+5. How many students attend learning sessions each month, and how many learning hours do they spend?
+6. Which instructors have the most enrollments, the highest average rating and the best completion rate?
+7. How satisfied are students with their courses, and which categories get the highest and lowest ratings?
+8. How much revenue does the platform earn each month and each year after refunds?
+9. Which courses and categories bring in the most revenue?
+10. Which countries do our students come from, and which marketing channels bring the most students?
+
+---
+
+## Raw Data Details
+
+The project contains the following tables:
+
+| Table | Rows | Columns |
 |---|---:|---:|
 | Students | 2,932 | 9 |
 | Courses | 50 | 14 |
@@ -69,98 +56,48 @@ The project uses eight related tables:
 | Learning Activity | 51,494 | 9 |
 | Course Review | 1,445 | 8 |
 
-The tables cover student profiles, course details, instructors, enrollments, payments, subscriptions, learning activity, and course reviews.
+---
 
-## Data Cleaning & Preparation
+## Tools & Data Cleaning
 
-Data preparation was performed in **Power Query** before building the report.
-
-### Students
-- Removed 4 duplicate/null rows.
-- Corrected data types across the table.
-- Standardized registration dates using **Change Type with Locale**.
-- Standardized gender values by replacing inconsistent entries, trimming spaces, and applying proper capitalization.
-- Removed empty values from Gender and Age Group.
-- Standardized City text using Trim and Capitalize Each Word.
-- Unified country naming conventions (for example, UAE and United Arab Emirates).
-
-### Courses
-- Corrected data types.
-- Standardized Category text using Trim and Capitalize Each Word.
-
-### Instructors
-- Corrected data types.
-- Standardized instructor names by trimming extra spaces and applying consistent capitalization.
-
-### Enrollment
-- Corrected data types.
-- Standardized Enrollment Status text.
-- Cleaned Final Score values by splitting the score from the `/100` text and removing the extra column.
-- Corrected Progress Percentage values greater than 1 by dividing the affected values by 100 and using a conditional column.
-- Removed rows with empty Last Activity Date values.
-
-### Payment
-- Corrected data types and removed duplicate records.
-- Standardized Payment Date using Change Type with Locale.
-- Standardized Payment Method text.
-- Removed rows with missing Payment ID or Student ID.
-- Cleaned Discount Amount values by removing currency text/symbols and converting the result to a decimal number.
-
-### Subscription
-- Corrected data types across the table.
-
-### Learning Activity
-- Corrected data types.
-- Cleaned Session Duration Minutes by extracting the numeric value before the space delimiter.
-
-### Course Review
-- Corrected data types.
-- Cleaned Rating values by extracting the numeric value before the space delimiter.
-
-## Tools & Techniques
-
-- **Power BI Desktop** — data modeling, measures, report development, and interactive dashboards.
-- **Power Query** — data cleaning, transformation, and standardization.
-- **DAX** — calculations and performance metrics.
-- **Data visualization** — KPI cards, bar charts, line charts, and doughnut charts.
-- **Interactive filtering** — slicers for exploring the report by relevant dimensions.
-
-## Repository Contents
-
-Once you add your project files, a suggested repository structure is:
-
-```text
-Nexora-Learning-Analytics/
-│
-├── README.md
-├── images/
-│   ├── 01_learning_enrollment_overview.jpg
-│   ├── 02_instructor_reviews_analysis.jpg
-│   ├── 03_revenue_analysis.jpg
-│   └── 04_student_acquisition_growth.jpg
-│
-├── data/
-│   └── [Add your dataset files here, if you intend to share them]
-│
-├── documentation/
-│   └── Educational Platform.docx
-│
-└── report/
-    └── [Add your Power BI .pbix file here]
-```
-
-> The folder names above are a suggested structure. Add your actual `.pbix`, dataset, and documentation files to the matching folders before publishing the repository. Make sure you have permission to share the data.
-
-## About Me
-
-I'm a **Junior Data Analyst** building practical projects to strengthen my data analysis and business intelligence skills. I enjoy cleaning and transforming data, exploring patterns, and presenting findings through clear, interactive dashboards.
-
-**Tools and skills:** Power BI, Power Query, DAX, Excel, data cleaning, data analysis, and data visualization.
-
-I'm continuously learning and looking forward to applying data analytics to real-world business problems.
+- **Power BI Desktop:** Used to build the data model, create measures, and develop interactive dashboards.
+- **Power Query:** Used to prepare and transform the source tables.
+- Corrected data types and standardized date formats.
+- Removed duplicate records and empty values where needed.
+- Standardized inconsistent text values, including names, categories, statuses, cities, countries, and payment methods.
+- Cleaned numeric fields such as scores, progress percentages, discount amounts, session durations, and ratings.
+- Prepared the data for analysis across students, courses, instructors, enrollments, payments, subscriptions, learning activities, and reviews.
 
 ---
 
-<p align="center">
-  <em>Thank you for visiting this project!</em>
-</p>
+## Key Insights
+
+- **Student Growth:** The platform reached **2,700 registered students** by the end of 2025. New registrations increased from 759 in 2023 to 930 in 2024 and 1,011 in 2025, although the growth rate slowed.
+- **Enrollment Growth:** Total course enrollments reached **5.37K**. Annual enrollments increased from 1.13K in 2023 to 1.18K in 2024 and 2.36K in 2025.
+- **Revenue Performance:** Net revenue reached **507.14K** over the three-year period. Net revenue in 2025 was 254.68K, representing approximately **46.16% growth** compared with 2024.
+- **Refunds:** Total refunds amounted to **38.02K**, approximately 7% of gross revenue.
+- **Learning Outcomes:** The overall completion rate was approximately **50.54%**, indicating an opportunity to improve learner retention and course completion.
+- **Student Satisfaction:** The average course rating was approximately **4.0 out of 5**, with around 73.4% of reviews rated 4 or 5 stars.
+- **Course Performance:** Data Analytics recorded the highest enrollment volume. The Data Analyst Career Program generated the highest course-level net revenue, at approximately **103K**.
+- **Student Acquisition:** Egypt was the largest student market, with **1,103 students**. Paid Social was the largest acquisition channel by student count, with **858 students**.
+
+---
+
+## Recommendations
+
+1. **Improve Course Completion:** The Academic team should investigate courses with low completion rates and introduce progress reminders, structured learning plans, and student support.
+2. **Reduce Refunds:** The Product and Academic teams should review refund reasons, course descriptions, and learner expectations.
+3. **Invest in Strong Courses:** Prioritize high-performing courses such as the Data Analyst Career Program while monitoring their completion rates and student ratings.
+4. **Improve Student Acquisition:** Focus on high-performing markets and channels while monitoring registration growth and the quality of acquired students.
+
+---
+
+## About Me
+
+I'm a **Junior Data Analyst** developing my skills in data cleaning, data analysis, and data visualization. I enjoy working with data and turning it into clear, useful insights.
+
+**Tools and skills:** Power BI, Power Query, DAX, Excel, data cleaning, and data visualization.
+
+---
+
+*Thank you for visiting this project!*
