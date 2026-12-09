@@ -105,7 +105,7 @@ The project contains the following tables:
 
 I'm Nadeen Ahmed, a **Junior Data Analyst** developing my skills in data cleaning, data analysis, and data visualization. I enjoy working with data and turning it into clear, useful insights.
 
-LinkedIn link:https://www.linkedin.com/in/nadeen-khamis-04b349265
+LinkedIn: https://www.linkedin.com/in/nadeen-khamis-04b349265
 Gmail: nadeenkhamis1992@gmail.com
 
 ---
