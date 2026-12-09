@@ -49,6 +49,10 @@ The project contains the following tables:
 
 - Change data types for the whole table.
 - **Category Column:** Different forms of data (e.g., data science & ai, Data Science & Ai) were edited using Trim and Capitalize Each Word.
+  
+| Column | Before | After |
+|---|---:|---:|
+| Category | data science & ai | Data Science & Ai |
 
 ### 3. Instructors Table
 
@@ -69,6 +73,12 @@ The project contains the following tables:
 - **Progress Percentage Column:** Some values were greater than 1. This was solved by duplicating the column, dividing the new column by 100, and then adding a conditional column to become the main Progress % column.
 - **Last Activity Date Column:** Empty (null) rows were removed.
 
+| Column | Before | After |
+|---|---:|---:|
+| Enrollment Status | Dropped, DROPPED | Dropped |
+| Final Score | 85/100 | 85 |
+
+
 ### 5. Payment Table
 
 **Rows:** 5,628  
@@ -80,6 +90,10 @@ The project contains the following tables:
 - **Payment Method Column:** Different forms of data (e.g., credit card, CREDIT CARD) were edited using Trim and Capitalize Each Word.
 - **Payment ID and Student ID Columns:** Empty (null) rows were removed.
 - **Discount Amount Column:** Different forms of data (e.g., USD and `$` added to numbers) were edited by splitting the column, removing the new column, and changing the data type to Decimal Number.
+
+| Column | Before | After |
+|---|---:|---:|
+| Payment Method |credit card, CREDIT CARD | Credit Card |
 
 ### 6. Subscription Table
 
@@ -105,22 +119,6 @@ The project contains the following tables:
 - **Rating Column:** Different forms of data (e.g., `stars` added to numbers) were edited by extracting values before the space delimiter.
 
 ---
-## Dashboard Preview
 
-### 1. Learning & Enrollment Overview
-
-![Learning and Enrollment Overview](images/01_learning_enrollment_overview.jpg)
-
-### 2. Instructor & Reviews Analysis
-
-![Instructor and Reviews Analysis](images/02_instructor_reviews_analysis.jpg)
-
-### 3. Revenue Analysis
-
-![Revenue Analysis](images/03_revenue_analysis.jpg)
-
-### 4. Student Acquisition & Growth
-
-![Student Acquisition and Growth](images/04_student_acquisition_growth.jpg)
 
 *Thank you for visiting this project!*
